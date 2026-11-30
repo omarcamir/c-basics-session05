@@ -22,6 +22,16 @@
             //Because Internal is accessible inside the class itself and inside only the same project
 
             #endregion
+
+            #region Q3 public class field
+            Console.WriteLine("\nQ3 public class field");
+
+            book1.Title = "CSharp Book";
+
+            Console.WriteLine($"book1.Title: {book1.Title}");
+            //Set Title's value, then print it
+
+            #endregion
         }
     }
 }
