@@ -51,6 +51,16 @@
             //
 
             #endregion
+
+            #region Q6 enum | cast int into Genre
+            Console.WriteLine("\nQ6 enum | cast int into Genre");
+
+            int genreNumber = 1;
+
+            Console.WriteLine($"\ncast int into Genre: {(Genre)genreNumber}");
+            //
+
+            #endregion
         }
     }
 }
