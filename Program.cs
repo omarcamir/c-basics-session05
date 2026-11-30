@@ -71,6 +71,16 @@
             //Fiction
 
             #endregion
+
+            #region Q8 enum | Enum.Parse()
+            Console.WriteLine("\nQ8 enum | Enum.Parse()");
+
+            string genreText = "Science";
+
+            Console.WriteLine($"\nstring into Genre Value: {Enum.Parse(typeof(Genre), genreText)}");
+            //
+
+            #endregion
         }
     }
 }
