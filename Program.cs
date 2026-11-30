@@ -61,6 +61,16 @@
             //
 
             #endregion
+
+            #region Q7 enum | convert into a string
+            Console.WriteLine("\nQ7 enum | convert into a string");
+
+            Genre genre = Genre.Fiction;
+
+            Console.WriteLine($"\ngenre into string: {genre.ToString()}");
+            //Fiction
+
+            #endregion
         }
     }
 }
