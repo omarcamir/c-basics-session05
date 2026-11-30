@@ -81,6 +81,23 @@
             //
 
             #endregion
+
+            #region Q9 enum | not a valid Genre value
+            Console.WriteLine("\nQ9 enum | not a valid Genre value");
+
+            string genreText2 = "Mystery";
+
+            if (Enum.TryParse(genreText2,out Genre genre2))
+            {
+                Console.WriteLine(genre2);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
+            //
+
+            #endregion
         }
     }
 }
