@@ -40,6 +40,17 @@
             //
 
             #endregion
+
+
+            #region Q5 enum | print the underlying int value
+            Console.WriteLine("\nQ5 enum | print the underlying int value");
+
+            Console.WriteLine($"\nint value of Genre.Fiction: {(int)Genre.Fiction}");
+            Console.WriteLine($"\nint value of Genre.NonFiction: {(int)Genre.NonFiction}");
+            Console.WriteLine($"\nint value of Genre.Science: {(int)Genre.Science}");
+            //
+
+            #endregion
         }
     }
 }
