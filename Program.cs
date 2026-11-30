@@ -32,6 +32,14 @@
             //Set Title's value, then print it
 
             #endregion
+
+            #region Q4 enum
+            Console.WriteLine("\nQ4 enum");
+
+            Console.WriteLine($"Genre.Scienc: {book1.genre}");
+            //
+
+            #endregion
         }
     }
 }

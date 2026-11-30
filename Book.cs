@@ -11,5 +11,16 @@ namespace c_basics_session05
         internal int copiesInStock = 5;
 
         public string Title;
+
+        public Genre genre { get; set; } = Genre.Science; 
     }
+
+
+    enum Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
+    }
+
 }
